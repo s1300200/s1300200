@@ -1,5 +1,7 @@
-# Hi, I'm Kota Sato
+# Kota Sato
 
-* 旅館風自己紹介URL:https://s1300200.github.io/
+### 旅館風自己紹介URL
+[老舗旅館 佐藤滉太](https://s1300200.github.io/)
 
-* Favorite BGM:[A track for coding](https://youtu.be/hBSDb7wXZp4?si=fYYk1IMzW8VEoJzO)
+### Favorite BGM
+[淡い黒色のコーホート/Shagma](https://youtu.be/hBSDb7wXZp4?si=fYYk1IMzW8VEoJzO)
